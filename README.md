@@ -258,13 +258,6 @@ This app uses [TheMealDB API](https://www.themealdb.com/api.php)
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
-
-Built as part of ViedaLabs Flutter Assignment
-
-**Submission Contact:**
-- Email: sharanya.nambiar@posha.com
-- Email: trisha.venkat@posha.com
 
 ## 🙏 Acknowledgments
 
@@ -277,10 +270,6 @@ Built as part of ViedaLabs Flutter Assignment
 ## 📞 Support
 
 For questions or issues, please create an issue in the repository.
-
----
-
-**Made with ❤️ using Flutter | Powered by TheMealDB APIl@example.com or create an issue in the repository.
 
 ---
 
