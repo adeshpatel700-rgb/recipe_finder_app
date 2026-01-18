@@ -1,0 +1,48 @@
+part of 'favorites_bloc.dart';
+
+abstract class FavoritesState extends Equatable {
+  const FavoritesState();
+
+  @override
+  List<Object> get props => [];
+}
+
+class FavoritesInitial extends FavoritesState {}
+
+class FavoritesLoading extends FavoritesState {}
+
+class FavoritesLoaded extends FavoritesState {
+  final List<Recipe> favorites;
+
+  const FavoritesLoaded(this.favorites);
+
+  @override
+  List<Object> get props => [favorites];
+}
+
+class FavoritesError extends FavoritesState {
+  final String message;
+
+  const FavoritesError(this.message);
+
+  @override
+  List<Object> get props => [message];
+}
+
+class FavoriteStatusLoaded extends FavoritesState {
+  final bool isFavorite;
+
+  const FavoriteStatusLoaded(this.isFavorite);
+
+  @override
+  List<Object> get props => [isFavorite];
+}
+
+class FavoriteStatusChanged extends FavoritesState {
+  final bool isFavorite;
+
+  const FavoriteStatusChanged(this.isFavorite);
+
+  @override
+  List<Object> get props => [isFavorite];
+}
